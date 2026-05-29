@@ -1,0 +1,67 @@
+# TriggerScout — Natural-language buying-signal triggers
+# Each trigger has an id, a plain-English description, and a weight (0-1)
+# that modulates the final score.
+
+triggers:
+  - id: hiring_data_engineer_modern_stack
+    description: >
+      Company is actively hiring a Data Engineer, Analytics Engineer, or similar
+      data infrastructure role, and the job posting mentions Snowflake, dbt,
+      BigQuery, Redshift, or Databricks.
+    weight: 1.0
+    tags: ["hiring", "data_stack"]
+
+  - id: recent_funding_seed_series_a
+    description: >
+      Company raised a Seed round, Pre-Seed, or Series A in the last 90 days.
+    weight: 0.95
+    tags: ["funding", "growth_signal"]
+
+  - id: recent_funding_series_b
+    description: >
+      Company raised a Series B in the last 90 days.
+    weight: 0.75
+    tags: ["funding", "growth_signal"]
+
+  - id: data_stack_migration
+    description: >
+      Company is migrating, evaluating, or replacing their data warehouse or ETL
+      pipeline — mentions moving off legacy tools (Hadoop, on-prem SQL, custom
+      scripts) toward cloud-native alternatives.
+    weight: 0.9
+    tags: ["migration", "pain_signal"]
+
+  - id: head_of_data_hire
+    description: >
+      Company is hiring a Head of Data, VP of Data, Chief Data Officer, or
+      building out their data team from scratch.
+    weight: 0.85
+    tags: ["hiring", "leadership"]
+
+  - id: scaling_data_team
+    description: >
+      Company is growing their data/analytics team by 2+ open roles simultaneously,
+      or a news article mentions rapid data team expansion.
+    weight: 0.8
+    tags: ["hiring", "team_growth"]
+
+  - id: dbt_or_snowflake_mention
+    description: >
+      Any signal that prominently features dbt, Snowflake, or both as current or
+      desired infrastructure.
+    weight: 0.7
+    tags: ["tech_signal", "data_stack"]
+
+  - id: data_reliability_pain
+    description: >
+      Company or employee publicly mentions data quality issues, pipeline
+      reliability problems, stale dashboards, or broken data.
+    weight: 0.85
+    tags: ["pain_signal", "reliability"]
+
+  - id: product_led_growth_scaling
+    description: >
+      SaaS company mentions product-led growth, self-serve expansion, or usage
+      data driving sales motions — implying need for real-time operational data.
+    weight: 0.7
+    tags: ["use_case", "plg"]

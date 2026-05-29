@@ -1,0 +1,46 @@
+# TriggerScout — ICP and product description
+# Adjust these to match the seller's actual ideal customer profile.
+
+product:
+  name: "DataSync Pro"
+  description: >
+    A real-time data pipeline platform that connects modern data stacks
+    (Snowflake, BigQuery, Redshift) with operational tools (Salesforce, HubSpot,
+    Slack). Replaces hand-rolled ETL glue code with a managed, low-latency sync
+    layer. Key differentiators: sub-second latency, native dbt integration,
+    no-code connector builder.
+
+icp:
+  company_stage:
+    - "seed"
+    - "series_a"
+    - "series_b"
+  headcount_range:
+    min: 20
+    max: 500
+  target_roles:
+    - "Data Engineer"
+    - "Analytics Engineer"
+    - "Head of Data"
+    - "VP Data"
+    - "Chief Data Officer"
+  tech_signals:
+    - "Snowflake"
+    - "dbt"
+    - "BigQuery"
+    - "Redshift"
+    - "Fivetran"
+    - "Airbyte"
+    - "Databricks"
+    - "Python"
+    - "Spark"
+  verticals:
+    - "SaaS"
+    - "Fintech"
+    - "E-commerce"
+    - "HealthTech"
+    - "MarTech"
+  exclusions:
+    - "consulting"
+    - "agency"
+    - "staffing"
